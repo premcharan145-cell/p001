@@ -1,0 +1,21 @@
+ .app h1{
+  color: #ff0000;
+  font-size: 2em;
+  text-align: center;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ }
+
+ .app {
+  text-align: center;
+  background-color: #f0f0f0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+ }
+.app p{
+  font-size: 1.2em;
+  color: #333333;
+}
+   
